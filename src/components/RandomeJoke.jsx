@@ -17,7 +17,7 @@ const ApiCall = () => {
 
       {data.map((joke) => {
         return <div className='bg-amber-200 p-4 h-full rounded-2xl overflow-scroll'>
-            <h1 className='text-2xl text-blue-900 font-bold mb-23'>Setup: <br /> <span className='text-black'>{joke.setup}</span></h1>
+            <h1 className='text-2xl text-blue-900 font-bold mb-10'>Setup: <br /> <span className='text-black'>{joke.setup}</span></h1>
 
             <h2 className='text-2xl text-red-800 font-bold'>Punchline: <br /> <span className='text-red-600'>{joke.punchline}</span></h2>
         </div>
