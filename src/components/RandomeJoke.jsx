@@ -13,7 +13,7 @@ const ApiCall = () => {
 
   return (
     <div className='flex flex-col gap-5 m-5 border-2 p-4 rounded-2xl h-100'>
-        <button onClick={getData} className="bg-red-500 text-white p-4 rounded-2xl w-50 cursor-pointer lg:hover:bg-red-600 flex justify-center mx-auto font-bold active:bg-red-600">Get a random joke</button>
+        <button onClick={getData} className="bg-red-500 text-white p-4 rounded-2xl w-50 cursor-pointer lg:hover:bg-red-600 flex justify-center mx-auto font-bold active:bg-red-600 active:scale-90 transition-all transform-200">Get a random joke</button>
 
       {joke && (
         <div className='bg-amber-200 p-4 h-full rounded-2xl overflow-scroll'>
